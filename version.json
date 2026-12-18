@@ -1,8 +1,8 @@
 {
-  "version": "2.2.5",
-  "googlePlay": "2.2.7",
-  "ruStore": "2.2.7",
-  "appGallery": "2.2.5",
+  "version": "2.2.6",
+  "googlePlay": "2.2.8",
+  "ruStore": "2.2.8",
+  "appGallery": "2.2.6",
   "configRevision": 5,
   "features": {
     "relativeProtection": {
